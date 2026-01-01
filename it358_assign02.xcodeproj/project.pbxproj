@@ -1,0 +1,142 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		F346548F2DE0461F009527F6 /* q01.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = q01.xcodeproj; path = q01/q01.xcodeproj; sourceTree = "<group>"; };
+		F34654A82DE04642009527F6 /* q02.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = q02.xcodeproj; path = q02/q02.xcodeproj; sourceTree = "<group>"; };
+		F34654C12DE04658009527F6 /* q03.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = q03.xcodeproj; path = q03/q03.xcodeproj; sourceTree = "<group>"; };
+		F34654DA2DE04699009527F6 /* q04.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = q04.xcodeproj; path = q04/q04.xcodeproj; sourceTree = "<group>"; };
+		F34654F32DE046B1009527F6 /* q05.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = q05.xcodeproj; path = q05/q05.xcodeproj; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		F34654752DE045F8009527F6 = {
+			isa = PBXGroup;
+			children = (
+				F34654F32DE046B1009527F6 /* q05.xcodeproj */,
+				F34654DA2DE04699009527F6 /* q04.xcodeproj */,
+				F34654C12DE04658009527F6 /* q03.xcodeproj */,
+				F34654A82DE04642009527F6 /* q02.xcodeproj */,
+				F346548F2DE0461F009527F6 /* q01.xcodeproj */,
+			);
+			sourceTree = "<group>";
+		};
+		F34654902DE0461F009527F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F34654A92DE04642009527F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F34654C22DE04658009527F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F34654DB2DE04699009527F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F34654F42DE046B1009527F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		F34654762DE045F8009527F6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1630;
+			};
+			buildConfigurationList = F34654792DE045F8009527F6 /* Build configuration list for PBXProject "it358_assign02_ans" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F34654752DE045F8009527F6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = F34654902DE0461F009527F6 /* Products */;
+					ProjectRef = F346548F2DE0461F009527F6 /* q01.xcodeproj */;
+				},
+				{
+					ProductGroup = F34654A92DE04642009527F6 /* Products */;
+					ProjectRef = F34654A82DE04642009527F6 /* q02.xcodeproj */;
+				},
+				{
+					ProductGroup = F34654C22DE04658009527F6 /* Products */;
+					ProjectRef = F34654C12DE04658009527F6 /* q03.xcodeproj */;
+				},
+				{
+					ProductGroup = F34654DB2DE04699009527F6 /* Products */;
+					ProjectRef = F34654DA2DE04699009527F6 /* q04.xcodeproj */;
+				},
+				{
+					ProductGroup = F34654F42DE046B1009527F6 /* Products */;
+					ProjectRef = F34654F32DE046B1009527F6 /* q05.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		F346547A2DE045F8009527F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = JU7VRVTLZK;
+			};
+			name = Debug;
+		};
+		F346547B2DE045F8009527F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = JU7VRVTLZK;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F34654792DE045F8009527F6 /* Build configuration list for PBXProject "it358_assign02_ans" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F346547A2DE045F8009527F6 /* Debug */,
+				F346547B2DE045F8009527F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F34654762DE045F8009527F6 /* Project object */;
+}
